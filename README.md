@@ -1,8 +1,8 @@
 <img width="100%" alt="Ye Cheng" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1a1b26,100:7aa2f7&text=Ye%20Cheng&fontColor=c0caf5&fontSize=44&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Kyoto%20University&descColor=7dcfff&descSize=16&descAlignY=60">
 
-At Kyoto University, working on blockchain simulation.
-I build tools for running and analyzing simulations, and spend a lot of my
-spare time tuning my Vim setup.
+Master's student at Kyoto University.
+I'm interested in building agents, agent applications and harnesses, and I
+spend a lot of my spare time tuning my Vim setup.
 
 Based in Kyoto, Japan (UTC+9).
 
