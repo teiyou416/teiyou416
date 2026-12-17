@@ -6,16 +6,21 @@ spend a lot of my spare time tuning my Vim setup.
 
 Based in Kyoto, Japan (UTC+9).
 
+## Projects
+
+- [Graze](https://github.com/teiyou416/Graze): checks your remaining agent subscription quota and open herdr workspaces, then suggests what to work on before the quota resets
+- [herdr-agent-logos](https://github.com/teiyou416/herdr-agent-logos): shows vendor logos in front of agent names in the herdr sidebar
+- [abc-harness](https://github.com/teiyou416/abc-harness): a command-line assistant for blockchain simulation research
+- [hackmd.vim](https://github.com/teiyou416/hackmd.vim): edit Markdown in Vim and sync notes with HackMD
+
 ## Research
 
 - [simblock_go](https://github.com/teiyou416/simblock_go): a Go port of the SimBlock blockchain simulator
 - [simblock_ba](https://github.com/teiyou416/simblock_ba): balance attack experiments on SimBlock-Go
-- [abc-harness](https://github.com/teiyou416/abc-harness): a command-line assistant for blockchain simulation research
 
-## Tools
+## Dotfiles
 
-- [hackmd.vim](https://github.com/teiyou416/hackmd.vim): edit Markdown in Vim and sync notes with HackMD
-- Dotfiles: [nvimdots](https://github.com/teiyou416/nvimdots), [tmuxdots](https://github.com/teiyou416/tmuxdots), [hyprdots](https://github.com/teiyou416/hyprdots)
+[nvimdots](https://github.com/teiyou416/nvimdots) · [tmuxdots](https://github.com/teiyou416/tmuxdots) · [hyprdots](https://github.com/teiyou416/hyprdots)
 
 ## Stack
 
