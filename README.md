@@ -19,7 +19,7 @@ Based in Kyoto, Japan (UTC+9).
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=go,py,lua,ts,swift,bash,neovim,vim,git,linux&theme=dark&perline=10" alt="Go, Python, Lua, TypeScript, Swift, Bash, Neovim, Vim, Git, Linux">
+<img src="https://skillicons.dev/icons?i=go,py,lua,ts,swift,bash,linux,neovim,vim,git,docker,kubernetes,aws,gcp&theme=dark&perline=7" alt="Go, Python, Lua, TypeScript, Swift, Bash, Linux, Neovim, Vim, Git, Docker, Kubernetes, AWS, GCP">
 
 ## Activity
 
