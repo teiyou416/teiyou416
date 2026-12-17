@@ -2,7 +2,7 @@
 
 Master's student at Kyoto University.
 I'm interested in building agents, agent applications and harnesses, and I
-spend a lot of my spare time tuning my Vim setup.
+spend a lot of my spare time on development of vim Plugin.
 
 Based in Kyoto, Japan (UTC+9).
 
