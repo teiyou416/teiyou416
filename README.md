@@ -1,4 +1,4 @@
-# Ye Cheng
+<img width="100%" alt="Ye Cheng" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1a1b26,100:7aa2f7&text=Ye%20Cheng&fontColor=c0caf5&fontSize=44&fontAlignY=38&desc=Blockchain%20simulation%20%C2%B7%20Kyoto%20University&descColor=7dcfff&descSize=16&descAlignY=60">
 
 At Kyoto University, working on blockchain simulation.
 I build tools for running and analyzing simulations, and spend a lot of my
@@ -19,9 +19,20 @@ Based in Kyoto, Japan (UTC+9).
 
 ## Stack
 
-**Languages:** Go, Python, Lua, TypeScript, Swift, Bash  
-**Daily tools:** Neovim, tmux, Git, Linux
+<img src="https://skillicons.dev/icons?i=go,py,lua,ts,swift,bash,neovim,vim,git,linux&theme=dark&perline=10" alt="Go, Python, Lua, TypeScript, Swift, Bash, Neovim, Vim, Git, Linux">
+
+## Activity
+
+<img width="480" alt="GitHub activity over the last year" src="https://github-readme-stats.vercel.app/api?username=teiyou416&show_icons=true&hide=stars&count_private=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=7dcfff&text_color=c0caf5&card_width=480&custom_title=Last%20year%20on%20GitHub">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/teiyou416/teiyou416/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/teiyou416/teiyou416/output/github-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/teiyou416/teiyou416/output/github-snake.svg">
+</picture>
 
 ## Contact
 
 [Website](https://teiyou416.ninja/) · [Email](mailto:teiyou416@gmail.com)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=80&color=0:7aa2f7,100:1a1b26">
