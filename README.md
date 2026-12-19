@@ -1,4 +1,4 @@
-<img width="100%" alt="Ye Cheng/TEIYOU" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1a1b26,100:7aa2f7&text=Ye%20Cheng%20%2F%20TEIYOU&fontColor=c0caf5&fontSize=44&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Kyoto%20University&descColor=7dcfff&descSize=16&descAlignY=60">
+<img width="100%" alt="Ye Cheng/TEIYOU" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1a1b26,100:7aa2f7&text=Ye%20Cheng%20%2F%20TEIYOU&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Kyoto%20University&descColor=ffffff&descSize=16&descAlignY=60">
 
 Master's student at Kyoto University.
 I'm interested in building agents, agent applications and harnesses, and I
