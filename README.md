@@ -8,6 +8,7 @@ Based in Kyoto, Japan (UTC+9).
 
 ## Projects
 
+- [termfolio](https://github.com/teiyou416/termfolio): a coding-agent style terminal for your personal site; visitors ask about you, and an LLM answers from your site's own pages
 - [Graze](https://github.com/teiyou416/Graze): checks your remaining agent subscription quota and open herdr workspaces, then suggests what to work on before the quota resets
 - [herdr-agent-logos](https://github.com/teiyou416/herdr-agent-logos): shows vendor logos in front of agent names in the herdr sidebar
 - [abc-harness](https://github.com/teiyou416/abc-harness): a command-line assistant for blockchain simulation research
